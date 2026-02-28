@@ -50,76 +50,9 @@ Backend:
 
 ## 📁 Project Structure
 
-ShopEZ_PRO/
-│
-├── client/                     # React Frontend
-│   │
-│   ├── public/
-│   │   └── index.html
-│   │
-│   ├── src/
-│   │   │
-│   │   ├── components/
-│   │   │   ├── Navbar.js
-│   │   │   ├── AdminRoute.js
-│   │   │   └── PrivateRoute.js (optional)
-│   │   │
-│   │   ├── pages/
-│   │   │   ├── Home.js
-│   │   │   ├── Login.js
-│   │   │   ├── Register.js
-│   │   │   ├── Cart.js
-│   │   │   ├── MyOrders.js
-│   │   │   ├── ProductDetail.js
-│   │   │   ├── AdminDashboard.js
-│   │   │   ├── AdminProducts.js
-│   │   │   ├── AdminCreateProduct.js
-│   │   │   └── OrdersAdmin.js
-│   │   │
-│   │   ├── App.js
-│   │   ├── index.js
-│   │   ├── index.css
-│   │   └── App.css
-│   │
-│   ├── package.json
-│   └── tailwind.config.js
-│
-│
-├── server/                     # Node + Express Backend
-│   │
-│   ├── config/
-│   │   └── db.js
-│   │
-│   ├── controllers/
-│   │   ├── authController.js
-│   │   ├── productController.js
-│   │   ├── cartController.js
-│   │   └── orderController.js
-│   │
-│   ├── middleware/
-│   │   ├── authMiddleware.js
-│   │   └── adminMiddleware.js
-│   │
-│   ├── models/
-│   │   ├── user.js
-│   │   ├── product.js
-│   │   ├── cart.js
-│   │   └── order.js
-│   │
-│   ├── routes/
-│   │   ├── authRoutes.js
-│   │   ├── productRoutes.js
-│   │   ├── cartRoutes.js
-│   │   └── orderRoutes.js
-│   │
-│   ├── .env
-│   ├── index.js
-│   └── package.json
-│
-│
-├── .gitignore
-└── README.md
-    |__readme.md
+ShopEZ_PRO/ │ ├── client/ # React Frontend │ │ │ ├── public/ │ │ └── index.html │ │ │ ├── src/ │ │ │ │ │ ├── components/ │ │ │ ├── Navbar.js │ │ │ ├── AdminRoute.js │ │ │ └── PrivateRoute.js (optional) │ │ │ │ │ ├── pages/ │ │ │ ├── Home.js │ │ │ ├── Login.js │ │ │ ├── Register.js │ │ │ ├── Cart.js │ │ │ ├── MyOrders.js │ │ │ ├── ProductDetail.js │ │ │ ├── AdminDashboard.js │ │ │ ├── AdminProducts.js │ │ │ ├── AdminCreateProduct.js │ │ │ └── OrdersAdmin.js │ │ │ │ │ ├── App.js │ │ ├── index.js │ │ ├── index.css │ │ └── App.css │ │ │ ├── package.json │ └── tailwind.config.js │ │ ├── server/ # Node + Express Backend │ │ │ ├── config/ │ │ └── db.js │ │ │ ├── controllers/ │ │ ├── authController.js │ │ ├── productController.js │ │ ├── cartController.js │ │ └── orderController.js │ │ │ ├── middleware/ │ │ ├── authMiddleware.js │ │ └── adminMiddleware.js │ │ │ ├── models/ │ │ ├── user.js │ │ ├── product.js │ │ ├── cart.js │ │ └── order.js │ │ │ ├── routes/ │ │ ├── authRoutes.js │ │ ├── productRoutes.js │ │ ├── cartRoutes.js │ │ └── orderRoutes.js │ │ │ ├── .env │ ├── index.js │ └── package.json │ │ ├── .gitignore └── README.md |__readme.md
+
+
 
 
 🧩 Architecture Flow (Clean Version)
@@ -193,3 +126,8 @@ Analytics Dashboard
 Order Tracking
 
 Pagination & Filters
+
+
+zip file: https://drive.google.com/file/d/1cvgyL2a_mD3Fv0ejugKDWEsDLv4VlYXJ/view?usp=sharing
+Demo Link: https://drive.google.com/file/d/1CI792jtMgwZLRnzGiOgZg4Tn1BAKznYk/view?usp=sharing
+Final Report: https://docs.google.com/document/d/1MCdE1wjWcH_jmss6sl1omn5_z3iDTkCV/edit?usp=sharing&ouid=113861899674000209725&rtpof=true&sd=true
